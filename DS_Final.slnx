@@ -3,5 +3,22 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="DS_Final/DS_Final.vcxproj" />
+  <Project Path="DS_Final/DS_Final.vcxproj" Id="65bc4b1a-9d3b-470b-b261-39c520d6083d" />
+  <Project Path="sol-DS26_W09_P1_S/sol-DS26_W09_P1_S.vcxproj" Id="7ca8c425-3fa1-44af-999f-ef0700998415" />
+  <Project Path="sol-DS26_W09_P2_F/sol-DS26_W09_P2_F.vcxproj" Id="1c4232af-8de5-4cb6-83df-835d7b4ac287" />
+  <Project Path="sol-DS26_W10_P1_F/sol-DS26_W10_P1_F.vcxproj" Id="e14604e1-13e0-4216-a40f-b4a75eae5ae6" />
+  <Project Path="sol-DS26_W10_P2_F/sol-DS26_W10_P2_F.vcxproj" Id="6909752c-a122-46fd-8960-3d3c7b527f42" />
+  <Project Path="sol-DS26_W10_P2_S/sol-DS26_W10_P2_S.vcxproj" Id="eea9f59a-587a-4eb4-a6cf-f61b66ee4ed2" />
+  <Project Path="sol-DS26_W11_P1_F/sol-DS26_W11_P1_F.vcxproj" Id="b6d1b2a8-d6b2-4ad4-8a6c-b41ffabcd877" />
+  <Project Path="sol-DS26_W11_P1_S/sol-DS26_W11_P1_S.vcxproj" Id="9a045f57-1c64-43fd-8db1-2f7c13a4294d" />
+  <Project Path="sol-DS26_W11_P2_F/sol-DS26_W11_P2_F.vcxproj" Id="8f0f855b-56f7-4150-bd78-22a1e160a351" />
+  <Project Path="sol-DS26_W11_P2_S/sol-DS26_W11_P2_S.vcxproj" Id="6f9267dd-e288-4c4f-bc8a-7abf020bde5d" />
+  <Project Path="sol-DS26_W12_P1_F/sol-DS26_W12_P1_F.vcxproj" Id="5f1c6201-21b2-4a6c-be93-4efc697081ca" />
+  <Project Path="sol-DS26_W12_P2_F/sol-DS26_W12_P2_F.vcxproj" Id="2ad2223b-d81b-47c8-8258-1f4048310151" />
+  <Project Path="sol-DS26_W13_P1_F/sol-DS26_W13_P1_F.vcxproj" Id="3fb8a141-d573-4053-b13d-d0853f7d19ab" />
+  <Project Path="sol-DS26_W13_P1_S/sol-DS26_W13_P1_S.vcxproj" Id="c1216322-b310-472b-b9d3-f854f923ea4f" />
+  <Project Path="sol-DS26_W13_P2_F/sol-DS26_W13_P2_F.vcxproj" Id="2934e1cd-f765-432e-b706-73f6df9c006b" />
+  <Project Path="sol-DS26_W14_P1_F/sol-DS26_W14_P1_F.vcxproj" Id="89828144-0a10-4b9b-819f-6c15784ca8de" />
+  <Project Path="sol-DS26_W14_P2_F/sol-DS26_W14_P2_F.vcxproj" Id="e57fc54f-50d3-4a33-b79d-dc27f49d14d2" />
+  <Project Path="sol-DS26_W14_P2_S/sol-DS26_W14_P2_S.vcxproj" Id="65a79eda-9a73-41ea-bc40-1415415ca357" />
 </Solution>
